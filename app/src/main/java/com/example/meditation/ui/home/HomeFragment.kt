@@ -15,7 +15,7 @@ import com.example.meditation.recadapters.MyFeel
 
 class HomeFragment : Fragment() {
 
-    override fun onCreateView( //
+    override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
         savedInstanceState: Bundle?
