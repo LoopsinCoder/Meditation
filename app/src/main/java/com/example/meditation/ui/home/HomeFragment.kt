@@ -24,6 +24,6 @@ class HomeFragment : Fragment() {
         val root = inflater.inflate(R.layout.fragment_home, container, false)
         val feel_recucler: RecyclerView = root.findViewById(R.id.feel_rec)
         feel_recucler.adapter = FeelRecycler(requireContext(), MyFeel().list)
-        return root //hi
+        return root //hin
     }
 }
